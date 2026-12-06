@@ -13,11 +13,12 @@ Watch the [demonstration video](https://www.youtube.com/watch?v=ifaCavl-Kgs).
 
 ## Currently Available Materials
 
-The current release contains source code and configuration parameters for:
+The current release contains the Unity C# scripts and configuration parameters for:
 
-- Experimental scene construction, including target layouts and ROI shapes.
-- The eye–head coordination mechanism used in GazeROI.
+- Experimental scene construction and task management for Study 2 (`GazeIMUEyeTrackingManager.cs`), including both space-constrained object interaction scenes (`Test1` and `Test2`).
+- Unity-side gaze target specification, interaction logic, and signal handling for GazeIMU and the comparison baselines (Dwell, EyeShadow, and GazeHand).
+- Custom static hand-pose detection and signal bridging for the PICO Unity Integration SDK (`PicoCustomHandGestureDetector.cs` and `PicoHandPoseDebugBridge.cs`).
 
 ## Planned Release
 
-The manuscript has not yet been accepted for publication. The remaining project materials, including the complete GazeIMU implementation and the implementations of the comparison techniques used in our experiments, will be released after publication.
+The remaining project materials, including the complete GazeIMU recognition pipeline (CNN-BiLSTM training and user-adaptive calibration code), firmware/sensor acquisition scripts, and the two application prototypes, will be released upon publication.
